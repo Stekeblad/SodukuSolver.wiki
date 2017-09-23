@@ -2,10 +2,13 @@ Welcome to the SodukuSolver wiki!
 The wiki is based on release version 1.0.0
 
 ## Understanding the UI
+
 ![The UI at launch](https://drive.google.com/open?uc=0Bw3YhbiZ0I3nUk9BVnpLN2xGeWs)
+
 Then you first launch SodukuSolver there is not much you can do, the first thing you need to do is to press the "Start/Restart" button.
 
 ![UI after Start/Restart is pressed](https://drive.google.com/uc?id=0Bw3YhbiZ0I3nb2pEMlpUcG16WHc)
+
 Then Start/Restart (1) is pressed all the cells for numbers on the top part of the window (7) is created, the presets list is populated (3) and the other buttons is enabled. If (1) is pressed again then all cells and text fields are cleared.
 
 The presets in the list (3) are manly for testing purpose and is hard-coded soduku boards that can be loaded to the cells above by clicking on one of them and then clicking the "load a default" button (4).
