@@ -3,9 +3,7 @@ The wiki is based on release version 1.0.0
 
 ## Understanding the UI
 
-![The UI at launch](https://drive.google.com/open?uc=0Bw3YhbiZ0I3nUk9BVnpLN2xGeWs)
-
-Then you first launch SodukuSolver there is not much you can do, the first thing you need to do is to press the "Start/Restart" button.
+Then you first launch SodukuSolver there is not much you can do, the first thing you need to do is to press the "Start/Restart" button. After that the UI lloks like this:
 
 ![UI after Start/Restart is pressed](https://drive.google.com/uc?id=0Bw3YhbiZ0I3nb2pEMlpUcG16WHc)
 
