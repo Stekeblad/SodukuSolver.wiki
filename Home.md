@@ -9,13 +9,13 @@ Then you first launch SodukuSolver there is not much you can do, the first thing
 
 Then Start/Restart (1) is pressed all the cells for numbers on the top part of the window (7) is created, the presets list is populated (3) and the other buttons is enabled. If (1) is pressed again then all cells and text fields are cleared.
 
-The presets in the list (3) are manly for testing purpose and is hard-coded soduku boards that can be loaded to the cells above by clicking on one of them and then clicking the "load a default" button (4).
+The presets in the list (3) are mainly for testing purpose and is hard-coded soduku boards that can be loaded to the cells above by clicking on one of them and then clicking the "load a default" button (4).
 
 After loading a board or manually entering numbers you can press the "Solve" (2) button to tell the program to attempt solving it. Before the solving actually starts all cells are checked to see if they contain valid characters or is empty. All valid characters is: a single space and the numbers 0 to 9. Any other character or if a cell contains more than one character it is considered invalid content and the position of that cell is displayed in text field (6). Another error at this point is that one number is found to occur more than once in a row, column or square, this will also appear in (6).
 
 The cell the error was found in has two digits, the first tells the row (starting at 0 in the top left corner going down) and the second is the column (starting at 0 in the top left corner going right).
 
-If the test is successful the actual solving begins and a timer is started. The output in text field (6) will now state if the solve was successful or not and text field (5) will tell how many microseconds the solve attempt took.
+If the test is successful the actual solving begins and a timer is started. The output in text field (6) will now state if the solve was successful or why it wasn't (eg. too hard for the algorithm, no solution) and text field (5) will tell how many microseconds the solve attempt took.
 
 ## Little about the solving algorithm
 
