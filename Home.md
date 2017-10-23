@@ -21,10 +21,22 @@ If the test is successful the actual solving begins and a timer is started. The 
 
 The solving function does not 'guess', if it is not sure that a certain number should go in a specific cell it will not place a number in it.
 
-To figure out what to place in a cell the function has two algorithms it is using. Here is a very short description of how they work, for more details check the code ([Code starts here](https://github.com/Stekeblad/SodukuSolver/blob/87170bb56215a46b57da4263c1c84f3c10131a3a/src/sample/SodukuSolver.java#L59)).
+To figure out what to place in a cell the function has four algorithms it is using. Here is a very short description of how they work, for more details check the code ([Code starts here](https://github.com/Stekeblad/SodukuSolver/blob/1f4b8494b821590f11a0961235bc030f025b6f1a/src/main/java/SodukuSolver/SodukuSolver.java#L100)).
 
 The first algorithm only places a number in a cell if that number is the only number that can be placed there based on what numbers already exists in that row, column and square.
 
 The second algorithm only places a number in a cell if that is the only cell that number can be placed in that row, column or square.
 
-They sound similar but they are not, you may need to read it again a few times. Maybe I will add a more detailed description in the future that will be easier to understand and not as complicated as trying to understand the code.
+The first two is very simple but the following starts to get a bit more advanced. But first I need to explain a thing that is going on in the background. To not scan the entire soduku again and again for every number that it tries to place there is a large list containing all currently possible values for every cell and it is created in the beginning. Every time a number is placed the possibilities is updated. The following algorithms does not directly place numbers, they only find numbers that can be excluded from the possibilities list.
+
+The third uses a solving method called "locked candidates" and works like this:
+type 1: If a number is only possible to place in a single row or a single column inside a square,
+then all squares in that row/column can have that number's possibilities removed from the row/column in question.
+
+type 2: If a square is alone to be able to have a number on a specific row or column,
+then all cells in that square that is not on that row/column can have the number's possibilities removed.
+
+The fourth uses a solving method called "naked pairs" and that one works like this:
+If two cells in a row/column/square can only have two different numbers according to the possibility list and it is the same two numbers, then no other cell on that row/column/square can have that number so it is removed from the other cell's possibilities.
+
+Another explanation (with examples) for the different techniques can be found here: http://www.angusj.com/sudoku/hints.php
